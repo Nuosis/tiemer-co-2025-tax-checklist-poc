@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tiemer & Co 2025 Tax Checklist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="kicker">Tiemer & Co</p>
+        <h1>2025 Personal Income Tax Return Checklist</h1>
+        <p>
+          Please submit by <strong>April 13, 2026</strong> to support the <strong>April 30, 2026</strong> filing deadline.
+        </p>
+      </header>
+
+      <form id="taxForm" class="card-grid">
+        <section class="card">
+          <h2>Client Information</h2>
+          <div class="field-grid two">
+            <label>
+              Client Name *
+              <input name="clientName" required />
+            </label>
+            <label>
+              Client Email *
+              <input type="email" name="clientEmail" required />
+            </label>
+            <label class="full">
+              Address & Phone (if changed)
+              <textarea name="addressPhone" rows="2"></textarea>
+            </label>
+            <label>
+              Filing for spouse/dependants?
+              <select name="filingForFamily">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label>
+              Number of dependants
+              <input type="number" min="0" name="dependants" />
+            </label>
+            <label class="full">
+              Spouse net income (line 236) / new child names & birth dates
+              <textarea name="spouseAndChildren" rows="2"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Banking, Crypto, Residence</h2>
+          <div class="field-grid two">
+            <label>
+              Direct deposit changed?
+              <select name="directDepositChanged">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label>
+              Held cryptocurrency in 2025?
+              <select name="cryptoHeld">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label class="full">
+              New banking info / void cheque details
+              <textarea name="bankingDetails" rows="2"></textarea>
+            </label>
+            <label>
+              Principal residence sold?
+              <select name="residenceSold">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label>
+              Year of acquisition
+              <input type="text" name="residenceAcquisitionYear" />
+            </label>
+            <label class="full">
+              Residence sale address and proceeds
+              <textarea name="residenceDetails" rows="2"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Employment & Other Income</h2>
+          <div class="check-grid">
+            <label><input type="checkbox" name="incomeEmployment" value="T4" /> T4</label>
+            <label><input type="checkbox" name="incomeEmployment" value="T4PS" /> T4PS</label>
+            <label><input type="checkbox" name="incomeEmployment" value="Tips/Gratuities" /> Tips & gratuities</label>
+            <label><input type="checkbox" name="incomeEmployment" value="T4E" /> T4E</label>
+            <label><input type="checkbox" name="incomePensions" value="T4" /> Pension T4</label>
+            <label><input type="checkbox" name="incomePensions" value="T4A" /> Pension T4A</label>
+            <label><input type="checkbox" name="incomePensions" value="T4RSP" /> T4RSP</label>
+            <label><input type="checkbox" name="incomePensions" value="T4RIF" /> T4RIF</label>
+            <label><input type="checkbox" name="incomeInvestment" value="T3" /> T3</label>
+            <label><input type="checkbox" name="incomeInvestment" value="T5" /> T5</label>
+            <label><input type="checkbox" name="incomeInvestment" value="Scholarships/Bursaries" /> Scholarships / bursaries</label>
+            <label><input type="checkbox" name="incomeInvestment" value="Other" /> Other income</label>
+          </div>
+          <div class="field-grid two top-gap">
+            <label>
+              Worked from home in 2025?
+              <select name="workedFromHome">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label>
+              Work-from-home address
+              <input name="homeOfficeAddress" />
+            </label>
+            <label class="full">
+              Additional income notes
+              <textarea name="otherIncomeNotes" rows="2"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Foreign Income & Property</h2>
+          <div class="field-grid two">
+            <label class="full">
+              Foreign source income and taxes paid (currency + amounts)
+              <textarea name="foreignIncome" rows="3"></textarea>
+            </label>
+            <label>
+              Foreign property total cost over CDN $100,000?
+              <select name="foreignPropertyThreshold">
+                <option value="">Select</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label>
+              Funds held outside Canada
+              <input name="fundsOutsideCanada" />
+            </label>
+          </div>
+          <div class="check-grid top-gap">
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Non-resident corporation shares" /> Non-resident corporation shares</label>
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Indebtedness owed by non-resident" /> Indebtedness owed by non-resident</label>
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Interests in non-resident trusts" /> Interests in non-resident trusts</label>
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Real property outside Canada" /> Real property outside Canada</label>
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Other property outside Canada" /> Other property outside Canada</label>
+            <label><input type="checkbox" name="foreignPropertyTypes" value="Held with Canadian dealer/trust company" /> Held with Canadian dealer/trust company</label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Deductions, Self Employment, Rental</h2>
+          <div class="check-grid">
+            <label><input type="checkbox" name="deductions" value="RRSP contributions" /> RRSP contributions</label>
+            <label><input type="checkbox" name="deductions" value="RRSP HBP/LLP" /> RRSP Home Buyer's / Lifelong Learning</label>
+            <label><input type="checkbox" name="deductions" value="Union/professional dues" /> Union/professional dues</label>
+            <label><input type="checkbox" name="deductions" value="Moving expenses" /> Moving expenses</label>
+            <label><input type="checkbox" name="deductions" value="Child care/adoption" /> Child care / adoption</label>
+            <label><input type="checkbox" name="deductions" value="Support payments" /> Spousal/child support payments</label>
+            <label><input type="checkbox" name="deductions" value="Interest expense" /> Interest expense</label>
+            <label><input type="checkbox" name="deductions" value="Accounting/investment fees" /> Accounting/investment fees</label>
+            <label><input type="checkbox" name="deductions" value="Tuition/student loan" /> Tuition/student loan</label>
+            <label><input type="checkbox" name="deductions" value="Medical expenses" /> Medical expenses</label>
+            <label><input type="checkbox" name="deductions" value="Charity/political contributions" /> Charity/political contributions</label>
+            <label><input type="checkbox" name="deductions" value="T2200/employment expenses" /> T2200 / employment expenses</label>
+            <label><input type="checkbox" name="deductions" value="Digital news subscriptions" /> Digital news subscriptions</label>
+            <label><input type="checkbox" name="deductions" value="BC rent credit" /> BC rent credit</label>
+          </div>
+          <div class="field-grid two top-gap">
+            <label>
+              Self-employment details
+              <textarea name="selfEmployment" rows="3" placeholder="Business income, expenses, home office, vehicle, capital assets"></textarea>
+            </label>
+            <label>
+              Capital dispositions
+              <textarea name="capitalDispositions" rows="3" placeholder="Securities statements, real estate purchase/sale docs"></textarea>
+            </label>
+            <label>
+              Rental property address
+              <input name="rentalAddress" />
+            </label>
+            <label>
+              Gross rental income
+              <input name="grossRentalIncome" />
+            </label>
+            <label class="full">
+              Rental expenses details
+              <textarea name="rentalExpenses" rows="2" placeholder="Property tax, mortgage interest, insurance, repairs, utilities, etc."></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Anything Else + Delivery</h2>
+          <div class="field-grid two">
+            <label class="full">
+              Any other applicable information
+              <textarea name="otherInfo" rows="3"></textarea>
+            </label>
+            <label>
+              Client recipient email *
+              <input type="email" name="recipientEmail" required />
+            </label>
+            <label>
+              CC email
+              <input type="email" name="ccEmail" value="rena@tiemercpa.com" />
+            </label>
+          </div>
+          <p class="note">
+            Submit will generate a PDF in your browser, download it, and open your email app with a draft to the client.
+            The user can then attach the downloaded PDF and send it to Tiemer & Co.
+          </p>
+        </section>
+
+        <button type="submit" class="submit-btn">Generate PDF + Open Email Draft</button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

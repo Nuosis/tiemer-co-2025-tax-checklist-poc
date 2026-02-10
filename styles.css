@@ -1,0 +1,201 @@
+:root {
+  --bg-a: #f4efe8;
+  --bg-b: #dbe7f0;
+  --card: #fffdf8;
+  --ink: #21303b;
+  --muted: #5c6b74;
+  --line: #c7d2da;
+  --accent: #0f6b5f;
+  --accent-2: #bf5a2a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 15% 10%, #f8f3df 0%, transparent 32%),
+    radial-gradient(circle at 90% 0%, #d7ecf2 0%, transparent 35%),
+    linear-gradient(135deg, var(--bg-a), var(--bg-b));
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.hero {
+  background: linear-gradient(130deg, #102b3e, #12544c 58%, #166777);
+  border-radius: 18px;
+  color: #f3f8fa;
+  padding: 1.4rem 1.4rem 1.7rem;
+  box-shadow: 0 14px 36px rgba(13, 23, 33, 0.24);
+}
+
+.kicker {
+  margin: 0;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0.88;
+}
+
+.hero h1 {
+  margin: 0.35rem 0 0.55rem;
+  font-family: "Merriweather", serif;
+  line-height: 1.2;
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+
+.hero p {
+  margin: 0;
+  color: #dbe9ef;
+}
+
+.card-grid {
+  margin-top: 1.2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid rgba(16, 43, 62, 0.1);
+  border-radius: 14px;
+  background: var(--card);
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(15, 35, 48, 0.09);
+  animation: rise 420ms ease both;
+}
+
+.card h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.06rem;
+}
+
+.field-grid {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.field-grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 0.58rem 0.62rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid color-mix(in hsl, var(--accent), #fff 65%);
+  border-color: var(--accent);
+}
+
+.check-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.55rem 0.8rem;
+}
+
+.check-grid label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--ink);
+}
+
+.check-grid input {
+  width: auto;
+}
+
+.top-gap {
+  margin-top: 0.9rem;
+}
+
+.note {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.submit-btn {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(125deg, var(--accent), var(--accent-2));
+  color: #fff;
+  padding: 0.85rem 1.2rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  justify-self: start;
+  box-shadow: 0 12px 25px rgba(15, 41, 39, 0.3);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+}
+
+.submit-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 6px 18px rgba(15, 41, 39, 0.3);
+}
+
+.status {
+  min-height: 1.1rem;
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--accent);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding: 1rem 0.7rem 2rem;
+  }
+
+  .hero,
+  .card {
+    border-radius: 12px;
+  }
+
+  .check-grid {
+    grid-template-columns: 1fr;
+  }
+}
